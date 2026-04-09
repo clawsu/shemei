@@ -1,0 +1,19 @@
+[project]
+name = "store-onboarding"
+version = "0.1.0"
+description = "一人门店新手引导技能，含回复话术知识库（小红书/抖音通用）"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+kb-vector = [
+    "chromadb>=0.4.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
